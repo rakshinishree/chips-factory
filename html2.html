@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chips Factory Website</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <style>
+        .image-container{
+            display: block;
+            padding-top: 10px;
+            margin-left: 100px;
+            margin-right: 100px;
+        }
+        .chips{
+            text-align: center;
+            text-decoration-color: black;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .hero {
+            background-image: url('chips-bg.jpg');
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Chips Factory</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+         <div class="image-container">
+        
+    <img src="https://i.postimg.cc/wBM6SK8s/outside-the-factory.jpg width:100px; height:150px;" >
+    
+        </div> 
+        <br>
+            <h1 class="chips">FRESH & CRISPY CHIPS</h1>
+        
+    </section>
+
+    <!-- Product Filter Section -->
+    <section id="products" class="container py-5">
+        <h2 class="text-center fw-bold mb-4">Our Products</h2>
+
+        <select id="filter" class="form-select w-50 mx-auto mb-4">
+            <option value="all">All</option>
+            <option value="spicy">Spicy</option>
+            <option value="salted">Salted</option>
+            <option value="masala"> Masala</option>
+        </select>
+
+        <div class="row" id="productList">
+
+            <div class="col-md-4 product spicy">
+                <div class="card product-card">
+                    <img src="c:\Users\raksh\Downloads\Homemade spicy potato Chips (Crisps).jpg" width="413px"; height="413px">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Spicy Chips</h5>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#buyModal">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 product salted">
+                <div class="card product-card">
+                    <img src="c:\Users\raksh\Downloads\WW Friendly Potato Chips (Air Fryer) Recipe.jpg" width="413px"; height="413px" >
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Salted Chips</h5>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#buyModal">Buy Now</button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 product mexican masala">
+                <div class="card product-card">
+                    <img src="c:\Users\raksh\Downloads\LAY'S CAMPESINA - Petit Fit by Cris.jpg" width="413px"; height="413px">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Masala Chips</h5>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#buyModal">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Chips Making Process -->
+    <section id="process" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Chips Manufacturing Process</h2>
+            <ul class="list-group">
+                <li class="list-group-item">1️⃣ Fresh Potatoes Collected</li>
+                <li class="list-group-item">2️⃣ Washing & Peeling</li>
+                <li class="list-group-item">3️⃣ Slicing</li>
+                <li class="list-group-item">4️⃣ Frying</li>
+                <li class="list-group-item">5️⃣ Seasoning</li>
+                <li class="list-group-item">6️⃣ Packaging</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Reviews Carousel -->
+    <section class="container py-5">
+        <h2 class="text-center fw-bold mb-4">Customer Reviews</h2>
+
+        <div id="reviewSlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active text-center p-4">
+                    <h5>⭐⭐⭐⭐⭐</h5>
+                    <p>Best chips ever!</p>
+                </div>
+                <div class="carousel-item text-center p-4">
+                    <h5>⭐⭐⭐⭐</h5>
+                    <p>Very crispy and fresh!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-dark text-white py-5">
+        <div class="container w-50">
+            <h2 class="text-center fw-bold mb-4">Contact Us</h2>
+            <form onsubmit="alert('Thank you! We will contact you soon.');">
+                <input class="form-control mb-3" placeholder="Name" />
+                <input class="form-control mb-3" placeholder="Phone Number" />
+                <textarea class="form-control mb-3" placeholder="Address"></textarea>
+                <button class="btn btn-warning w-100">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Buy Now Modal -->
+    <div class="modal fade" id="buyModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header"><h5>Order Chips</h5></div>
+                <div class="modal-body">
+                    <input class="form-control mb-3" placeholder="Your Name" />
+                    <input class="form-control mb-3" placeholder="Phone Number" />
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-success">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Filter Script -->
+    <script>
+        document.getElementById("filter").addEventListener("change", function() {
+            let value = this.value;
+            document.querySelectorAll(".product").forEach(p => {
+                p.style.display = (value === "all" || p.classList.contains(value)) ? "block" : "none";
+            });
+        });
+    </script>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        ScrollReveal().reveal('.product-card', { distance: '40px', origin: 'bottom', interval: 200 });
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
